@@ -1,0 +1,23 @@
+
+# Byte-compiled / caches
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual envs
+venv/
+env/
+
+# Secrets and env files
+.env
+
+# Optional: large models (if you prefer LFS)
+*.pkl
+    
